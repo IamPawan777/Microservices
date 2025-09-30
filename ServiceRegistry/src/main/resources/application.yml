@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: ServiceRegistry
+eureka:
+  client:
+    register-with-eureka: false     # so that current file is not register as a sever
+    fetch-registry: false          # so that current file not fetch information
+#    service-url:
+#      defaultZone: http://localhost:8761/eureka/
+
+server:
+  port: 8761
+#  servlet:
+#    context-path: /registry
+
+
